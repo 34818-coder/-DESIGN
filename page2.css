@@ -1,0 +1,12 @@
+body{
+    background-image: url(Image/Starry-Night-Vincent-Van-Gogh.webp);
+   background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment:fixed;
+}
+header{
+    color: white;
+}
+main{
+    color: white;
+}

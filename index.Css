@@ -1,0 +1,40 @@
+body{
+    color: rgb(255, 255, 255);
+}
+h1{color: white;
+
+}
+body{
+    background-color: aliceblue(228,192,146);
+    background-image:url("Image/color-guide-paper.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment:fixed;
+}
+.dot {
+   border-style: groove;
+   border: Spx;
+}
+
+div{
+    width: 50%;
+    height: 500px;
+    background-color: aliceblue;
+    padding:20px;
+    border: 10px solid firebrick;
+    margin-top: 100px;
+    margin-left: 100px;
+    text-align:justify;
+    text-decoration-line: overline;
+    font-family: Impact, Haettenschweiler, Arial Narrow Bold, sans-serif;
+    font-size: 50px;
+    font-weight: italic;
+    font-weight: bold;
+    
+}
+header{
+    color: white;
+}
+main{
+    color: white;
+}

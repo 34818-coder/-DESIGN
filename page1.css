@@ -1,0 +1,12 @@
+body{
+    background-image: url(Image/hero-image-1.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment:fixed;
+}
+header{
+    color: white;
+}
+main{
+    color: white;
+}
